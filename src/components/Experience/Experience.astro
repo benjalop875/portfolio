@@ -1,0 +1,65 @@
+---
+import ExperienceItem from "./ExperienceItem.astro";
+
+const EXPERIENCE = [
+    {
+    date: "2025-09 / Actualmente",
+    title: "Capacitador y Desarrollador – Genium Capacitaciones",
+    description:
+      "Diseño y desarrollo de la landing page institucional, optimizando la presencia digital. Imparto capacitaciones en desarrollo web y tecnologías digitales orientadas a los primeros semestres.",
+  },
+  {
+    date: "2025-03 / Actualmente",
+    title: "Tutor Privado – Matemáticas",
+    description:
+      "Tutorías personalizadas enfocadas en el razonamiento lógico y la resolución de problemas. Planificación de clases adaptadas al nivel y ritmo de cada estudiante.",
+  },
+  {
+    date: "2025-04 / 2025-07",
+    title: "Pasante Profesional – Escuela Militar de Ingeniería (Dirección de Posgrado)",
+    description:
+      "Apoyo en la gestión administrativa y académica del área de posgrado. Elaboración de material promocional y diseño de contenido digital para difusión institucional.",
+  },
+  {
+    date: "2024-03 / 2024-08",
+    title: "Consultor Externo de Desarrollo de Software – Fundación Patiño",
+    description:
+      "Desarrollo de backend con .NET Core y frontend con Angular. Participación en equipos ágiles para la creación de un sistema de gestión de activos fijos.",
+  },
+  {
+    date: "2023-10 / 2023-12",
+    title: "Ingeniero de Sistemas Junior – QB Arquitectura",
+    description:
+      "Desarrollo de formularios digitales e implementación de pequeños sistemas web para la gestión interna de inventarios y materiales.",
+  },
+  {
+    date: "2023-07 / 2023-09",
+    title: "Ingeniero de Sistemas Junior – DRYLINE",
+    description:
+      "Administración, respaldo y organización de datos para garantizar la integridad y disponibilidad de la información empresarial.",
+  },
+  {
+    date: "2023-01 / 2023-03",
+    title: "Pasante – DRYLINE",
+    description:
+      "Mantenimiento y configuración de equipos informáticos, asegurando la operatividad de la infraestructura tecnológica de la empresa.",
+  },
+  {
+    date: "2022-08 / 2022-12",
+    title: "Pasante – Escuela Militar de Ingeniería",
+    description:
+      "Desarrollo de una base de datos SQL, soporte técnico a distintas áreas e implementación de componentes en la página web institucional.",
+  },
+];
+---
+
+
+<ol class="relative border-s border-gray-200 dark:border-gray-700">
+    {
+        EXPERIENCE.map((item) => (
+            <li class="mb-10 ms-4">
+                <ExperienceItem {...item} />
+            </li>
+        ))
+    }
+</ol>

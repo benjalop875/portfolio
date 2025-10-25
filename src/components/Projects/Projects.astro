@@ -1,0 +1,106 @@
+---
+import NextJS from "../Icons/NextJS.astro";
+import Tailwind from "../Icons/Tailwind.astro";
+import ProjectsItems from "./ProjectsItems.astro";
+import HTMLIcon from "../Icons/Html.astro";
+import CSSIcon from "../Icons/Css.astro";
+import JSIcon from "../Icons/Javascript.astro";
+import TSIcon from "../Icons/Typescript.astro";
+import AngularIcon from "../Icons/Angular.astro";
+import CSharpIcon from "../Icons/csharp.astro";
+import netIcon from "../Icons/net.astro";
+import SQLIcon from "../Icons/Sql.astro";
+import AstroIcon from "../Icons/Astro.astro";
+
+const TAGS = {
+  NEXT: {
+    name: "Next.js",
+    class: "bg-black text-white",
+    icon: NextJS,
+  },
+  TAILWIND: {
+    name: "Tailwind CSS",
+    class: "bg-[#003159] text-white",
+    icon: Tailwind,
+  },
+  HTML: {
+    name: "HTML",
+    class: "bg-[#E44D26] text-white",
+    icon: HTMLIcon,
+  },
+  CSS: {
+    name: "CSS",
+    class: "bg-[#264de4] text-white",
+    icon: CSSIcon,
+  },
+  JAVASCRIPT: {
+    name: "JavaScript",
+    class: "bg-[#F7DF1E] text-black",
+    icon: JSIcon,
+  },
+  TYPESCRIPT: {
+    name: "TypeScript",
+    class: "bg-[#3178C6] text-white",
+    icon: TSIcon,
+  },
+  ANGULAR: {
+    name: "Angular",
+    class: "bg-[#DD0031] text-white",
+    icon: AngularIcon,
+  },
+  CSHARP: {
+    name: "C#",
+    class: "bg-[#68217A] text-white",
+    icon: CSharpIcon,
+  },
+  NET: {
+    name: ".NET",
+    class: "bg-[#512BD4] text-white bg-black",
+    icon: netIcon,
+  },
+  SQL: {
+    name: "SQL",
+    class: "bg-[#CC2927] text-white",
+    icon: SQLIcon,
+  },
+  ASTRO: {
+    name: "Astro",
+    class: "bg-[#0EA5E9] text-white",
+    icon: AstroIcon,
+  },
+};
+const PROJECTS = [
+  {
+    title: "Landing Page - Genium Capacitaciones",
+    description:
+      "Diseño y desarrollo completo de la landing page institucional de Genium Capacitaciones. Proyecto enfocado en mejorar la presencia digital de la organización y optimizar la experiencia del usuario. Implementado con tecnologías modernas, diseño responsivo y estructura escalable.",
+    link: "https://strong-pika-322098.netlify.app", 
+    image: "/projects/lading-genium.jpeg", 
+    github: "https://github.com/benjalop875/GeniumLanding.git",
+    certified: false,
+    tags: [TAGS.ANGULAR, TAGS.TAILWIND],
+  },
+  {
+    title: "Sistema de Activos Fijos - Fundación Patiño",
+    description:
+      "Sistema web desarrollado para la gestión de activos fijos de la Fundación Patiño. Incluye registro, control y auditoría de activos, panel de administración y API RESTful. Proyecto desarrollado con .NET Core, Angular y SQL Server bajo metodología ágil.",
+    image: "/projects/project-Fundacion.jpg", 
+    certified: true,
+    tags: [TAGS.NET, TAGS.ANGULAR,TAGS.TAILWIND, TAGS.SQL],
+  },
+  {
+  title: "Portafolio Personal - benjalop.dev",
+  description:
+    "Portafolio digital desarrollado con Astro y TailwindCSS. Muestra mis proyectos, experiencia profesional y pasiones. Optimizado para rendimiento y diseño responsivo, con un enfoque minimalista y visualmente atractivo.",
+  link: "https://benjalop.dev",
+  image: "/projects/porfolio.jpeg",
+  certified: false,
+  tags: [TAGS.ASTRO, TAGS.TAILWIND, TAGS.JAVASCRIPT],
+},
+
+];
+---
+
+<div class="flex flex-col gap-y-16">
+  {PROJECTS.map((item) => <ProjectsItems {...item} />)}
+</div>
